@@ -17,6 +17,7 @@ def xem_dang_muon():
     dem = 0
     for tb in thiet_bi:
         if tb["nguoi_muon"] is not None:
+            print(f'{tb["ma"]} - {tb["ten"]}: {tb["nguoi_muon"]} ({tb["so_ngay"]} ngày)')
             dem += 1
     return dem
 if __name__ == "__main__":
