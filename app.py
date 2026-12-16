@@ -22,3 +22,11 @@ def xem_dang_muon():
     return dem
 if __name__ == "__main__":
     print("Quản lý thiết bị phòng Lab")
+def tra_thiet_bi(ma_tb, so_ngay_giu):
+    for tb in thiet_bi:
+        if tb["ma"] == ma_tb:
+            if tb["nguoi_muon"] is None:
+                return -1
+            qua_han = max(0, so_ngay_giu - tb["so_ngay"])
+            return qua_han * MUC_PHAT
+    return -1
